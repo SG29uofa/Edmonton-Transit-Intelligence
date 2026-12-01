@@ -75,35 +75,35 @@ ArcGIS Online was used to create eight geographical maps for service frequency, 
 
 ### Weekday Service Frequency
 
-![Weekday Service Frequency](GIS/Weekday_Service_Frequency.png)
+![Weekday Service Frequency](GIS/Weekday Service Frequency.png)
 
 ### Weekend Service Frequency
 
-![Weekend Service Frequency](GIS/Weekend_Service_Frequency.png)
+![Weekend Service Frequency](GIS/Weekend Service Frequency.png)
 
 ### Weekday 400m Accessibility
 
-![Weekday 400m Accessibility](GIS/Weekday_400m_Accessibility.png)
+![Weekday 400m Accessibility](GIS/Weekday 400m Accessibility.png)
 
 ### Weekday 800m Accessibility
 
-![Weekday 800m Accessibility](GIS/Weekday_800m_Accessibility.png)
+![Weekday 800m Accessibility](GIS/Weekday 800m Accessibility.png)
 
 ### Weekend 400m Accessibility
 
-![Weekend 400m Accessibility](GIS/Weekend_400m_Accessibility.png)
+![Weekend 400m Accessibility](GIS/Weekend 400m Accessibility.png)
 
 ### Weekend 800m Accessibility
 
-![Weekend 800m Accessibility](GIS/Weekend_800m_Accessibility.png)
+![Weekend 800m Accessibility](GIS/Weekend 800m Accessibility.png)
 
 ### Potential Service Gaps
 
-![Potential Service Gaps](GIS/Potential_Service_Gaps.png)
+![Potential Service Gaps](GIS/Potential Service Gaps.png)
 
 ### Weekend Accessibility Reduction
 
-![Weekend Accessibility Reduction](GIS/Weekend_Accessibility_Reduction.png)
+![Weekend Accessibility Reduction](GIS/Weekend Accessibility Reduction.png)
 
 ## Key Findings
 
